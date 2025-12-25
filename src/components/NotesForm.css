@@ -1,0 +1,44 @@
+.notes-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.notes-form__input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.notes-form__input:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.notes-form__button {
+  padding: 10px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.notes-form__button:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.notes-form__button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.notes-form__error {
+  color: #d32f2f;
+  margin-top: 8px;
+  font-size: 14px;
+}
